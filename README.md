@@ -19,8 +19,8 @@ The goal is to enable procurement and production teams to:
 - adjust safety stocks proactively,
 - reduce the risk of production downtime.
 
-### 2. Your Role as a Forward Deployed AI Engineer
-As a Forward Deployed AI Engineer, you collaborate directly with stakeholders across Procurement, Supply Chain, and Production. You are expected to:
+### 2. Your Role as a Data Science and Management Consultant
+As a Data Science and Management Consultant, you collaborate directly with stakeholders across Procurement, Supply Chain, and Production. You are expected to:
 - understand business processes and operational bottlenecks,
 - analyze the data model and interfacing systems,
 - design and prototype AI-driven solutions,
